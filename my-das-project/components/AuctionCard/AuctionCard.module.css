@@ -1,0 +1,25 @@
+.card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin: 0.5rem;
+  width: 220px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.image {
+  border-radius: 5px;
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #333;
+  margin: 0.5rem 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: black;
+  margin: 0.5rem 0;
+}

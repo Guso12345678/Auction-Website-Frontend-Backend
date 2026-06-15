@@ -1,0 +1,42 @@
+.header {
+  padding: 2rem; /* Mantenemos el padding grande */
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: space-between; /* Asegura que el logo y los enlaces se separen */
+  align-items: center;
+  min-height: 100px; /* Altura mínima del header */
+}
+.texto {
+  color: black;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.navLinks {
+  display: flex;
+  gap: 2rem; 
+}
+
+.navLink {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 1.5rem; 
+}
+
+.navLink:hover {
+  color: orange;
+}
+
+.logoutButton {
+  margin-left: 1rem;
+  cursor: pointer;
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}

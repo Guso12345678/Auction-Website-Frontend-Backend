@@ -1,0 +1,61 @@
+/* components/Filters/Filters.module.css */
+.filtersForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  gap: 15px;
+  margin: 20px auto;
+  max-width: 400px; 
+  padding: 20px;
+  background-color: #f9f9f9; 
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  width: 100%; 
+}
+
+.label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.input,
+.select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  width: 100%; 
+  box-sizing: border-box; 
+}
+
+.input:focus,
+.select:focus {
+  outline: none;
+  border-color: #ff6200; 
+}
+
+.filterButton {
+  padding: 10px 20px;
+  background-color: #ff6200;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.filterButton:hover {
+  background-color: #e55a00;
+}
+
+.filterButton:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
